@@ -296,8 +296,10 @@ if [[ -n $current_version ]]; then
     fi
   done
   if ((changed == 0)); then
-    printf 'Neither README.md nor PACKAGES.md mentions %s\n' "$current_version" >&2
-    exit 1
+    # A first version of a package (or a release that already updated the docs
+    # in an earlier publish) may not mention the previous version. The package
+    # archive is still valid, so continue instead of aborting.
+    printf 'Neither README.md nor PACKAGES.md mentions %s; leaving docs unchanged\n' "$current_version" >&2
   fi
 fi
 
