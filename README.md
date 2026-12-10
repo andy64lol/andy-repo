@@ -21,7 +21,7 @@ SigLevel = Optional
 Server = https://andy64lol.github.io/andy-repo/
 ```
 
-The current versions on both architectures are Lynxer `0.1.9b2-5`,
+The current versions on both architectures are Lynxer `0.1.9b3-1`,
 Desktools `0.1.0-1`, Elfinstaller `0.1.0-1`, Tandem `0.2.1-1`, and Cyz
 `0.0.2-1`. The detached `cyz-debug` symbols are available for `x86_64` only.
 Refresh the package databases after adding the repository with `sudo pacman
