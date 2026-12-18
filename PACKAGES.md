@@ -8,8 +8,8 @@ which is `x86_64`-only.
 | --- | --- | --- | --- | --- |
 | `cyz` | `0.0.2-1` | Cyz compiler (`.cyz` to C via `cc`) | `gcc`, `zlib`, `openssl`, `sqlite`, `ncurses` | https://github.com/andy64lol/Cyz |
 | `cyz-debug` (x86_64 only) | `0.0.2-1` | Detached debugging symbols for `cyz` | — | https://github.com/andy64lol/Cyz |
-| `desktools` | `0.1.0-1` | Create and edit `.desktop` launchers | `gcc-libs` | — |
-| `elfinstaller` | `0.1.0-1` | A simple terminal application to install and manage ELF packages | — | https://github.com/andy64lol/elfinstaller |
+| `desktools` | `0.1.0-2` | Create and edit `.desktop` launchers | `gcc-libs` | — |
+| `elfinstaller` | `0.1.0-2` | A simple terminal application to install and manage ELF packages | — | https://github.com/andy64lol/elfinstaller |
 | `lynxer` | `0.1.9b4-1` | A small, statically-flavoured C-style programming language with a standalone native runtime | `libffi`, `alsa-lib`, `bzip2` | https://github.com/andy64lol/Lynxer |
 | `tandem` | `0.2.1-1` | A language, compiler, package workflow, and embedded runtime for Lua programs | `gcc-libs`, `openssl`, `zlib` | https://github.com/andy64lol/Tandem |
 
@@ -19,16 +19,16 @@ which is `x86_64`-only.
 
 - `cyz-0.0.2-1-x86_64.pkg.tar.zst`
 - `cyz-debug-0.0.2-1-x86_64.pkg.tar.zst`
-- `desktools-0.1.0-1-x86_64.pkg.tar.zst`
-- `elfinstaller-0.1.0-1-x86_64.pkg.tar.zst`
+- `desktools-0.1.0-2-x86_64.pkg.tar.zst`
+- `elfinstaller-0.1.0-2-x86_64.pkg.tar.zst`
 - `lynxer-0.1.9b4-1-x86_64.pkg.tar.zst`
 - `tandem-0.2.1-1-x86_64.pkg.tar.zst`
 
 ### aarch64
 
 - `cyz-0.0.2-1-aarch64.pkg.tar.xz`
-- `desktools-0.1.0-1-aarch64.pkg.tar.xz`
-- `elfinstaller-0.1.0-1-aarch64.pkg.tar.xz`
+- `desktools-0.1.0-2-aarch64.pkg.tar.xz`
+- `elfinstaller-0.1.0-2-aarch64.pkg.tar.xz`
 - `lynxer-0.1.9b4-1-aarch64.pkg.tar.xz`
 - `tandem-0.2.1-1-aarch64.pkg.tar.xz`
 
